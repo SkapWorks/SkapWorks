@@ -6,7 +6,7 @@
 
 | Проект | Что это | Срок · часы · бюджет |
 |---|---|---|
-| **Kufar Analyzer** — [кейс](https://github.com/SkapWorks/marketplace-analytics) · [демо](https://skapworks.github.io/marketplace-analytics-demo/) · [бот](https://t.me/kufar_analyzer_bot) · [канал](https://t.me/kufar_analytics) | Сервис аналитики и мониторинга Kufar.by: рынок в 14 разделах, PDF и XLSX, мониторинг новых лотов в комплекте. Пакеты объявлений $2–$22 (до 40 000), бесплатный старт 2 000 объявлений и 5 дней мониторинга. Бот + мини-приложение, оплата Stars / крипта / карта | 3 недели · ~300 ч · ~$50 |
+| **Kufar Analyzer** — [кейс](https://github.com/SkapWorks/kufarby-analytics) · [демо](https://skapworks.github.io/kufarby-analytics-demo/) · [бот](https://t.me/kufar_analyzer_bot) · [канал](https://t.me/kufar_analytics) | Сервис аналитики и мониторинга Kufar.by: рынок в 14 разделах, PDF и XLSX, мониторинг новых лотов в комплекте. Пакеты объявлений $2–$22 (до 40 000), бесплатный старт 2 000 объявлений и 5 дней мониторинга. Бот + мини-приложение, оплата Stars / крипта / карта | 3 недели · ~300 ч · ~$50 |
 | **AV Analyzer** — [кейс](https://github.com/SkapWorks/avby-analytics) · [демо](https://skapworks.github.io/avby-analytics-demo/) · [бот](https://t.me/av_analyzer_bot) · [канал](https://t.me/av_analytics_by) | То же для av.by: автомобили и запчасти. Пакеты $3–$20 (до 25 000), бесплатный старт 2 000 объявлений и 3 дня, подробный режим с разбором описаний ИИ, оценка отдельно для дилеров и частников | 5 дней · ~70 ч · ~$30 |
 
 Мини-приложения: [Kufar Monitor](https://github.com/SkapWorks/kufar-monitor) · [AV Monitor](https://github.com/SkapWorks/av-monitor). Отдельно — еженедельная проверка категорий Kufar (193) и сканер изменений контракта av.by; автопостинг в каналы с ручным подтверждением.
@@ -17,6 +17,6 @@
 
 **Почему код закрыт.** Это коммерческие сервисы. Публично — результат, метод, сроки и ограничения; ядро сбора остаётся приватным. Пет-проекты, не продакшн, поддержка best-effort.
 
-**Журнал разработки:** [Kufar: три недели, пять развилок](https://github.com/SkapWorks/marketplace-analytics/blob/main/CASE.md) · [AV: пять дней на второй контур](https://github.com/SkapWorks/avby-analytics/blob/main/CASE.md)
+**Журнал разработки:** [Kufar: три недели, пять развилок](https://github.com/SkapWorks/kufarby-analytics/blob/main/CASE.md) · [AV: пять дней на второй контур](https://github.com/SkapWorks/avby-analytics/blob/main/CASE.md)
 
 Контакт: [@SkapWorks](https://t.me/SkapWorks)
